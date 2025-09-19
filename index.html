@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DEV ARES - Portfólio</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+<style>
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family:'Poppins',sans-serif; background:#0a0a1a; color:#fff; scroll-behavior:smooth; }
+
+    /* Header */
+    header {
+        background: linear-gradient(90deg,#ff2dbf,#7a00ff);
+        padding:60px 20px;
+        text-align:center;
+        box-shadow:0 0 30px #ff2dbf;
+    }
+    header h1 {
+        font-size:3em;
+        font-family:'Orbitron',sans-serif;
+        color:#fff;
+        text-shadow:0 0 20px #ff5cff;
+        margin-bottom: 20px;
+    }
+    
+    /* Biografia no Header */
+    header .bio {
+        max-width: 800px;
+        margin: 0 auto;
+        font-size: 1.1em;
+        line-height: 1.6;
+        padding: 0 10px;
+        text-align: center;
+    }
+    header .bio p {
+        color: #ddd;
+    }
+    
+    /* Nav */
+    nav {
+        display:flex; flex-wrap:wrap;
+        justify-content:center;
+        gap:15px;
+        background:#1a1a2e;
+        padding:15px;
+        position:sticky; top:0; z-index:100;
+    }
+    nav a {
+        color:#fff; text-decoration:none;
+        font-weight:bold; padding:10px 18px;
+        border-radius:8px; transition:0.3s;
+    }
+    nav a:hover {
+        background:#ff2dbf;
+        box-shadow:0 0 15px #ff2dbf;
+    }
+
+    /* Sections */
+    section { padding:70px 20px; max-width:1100px; margin:0 auto; }
+    h2 {
+        color:#ff5cff;
+        margin-bottom:40px;
+        text-align:center;
+        font-size:2.2em;
+        text-shadow:0 0 12px #ff5cff;
+    }
+
+    /* Conteúdo de Tabs */
+    .tab-content { display:none; animation:fade 0.6s; }
+    .tab-content.active { display:block; }
+    @keyframes fade { from{opacity:0;} to{opacity:1;} }
+
+    .imgs {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        justify-content: center;
+        align-items: center;
+    }
+    .imgs img {
+        height: 250px; /* Altura fixa para todos os containers de imagem */
+        border-radius: 12px;
+        border: 2px solid #ff2dbf;
+        box-shadow: 0 0 15px #7a00ff;
+        transition: 0.3s;
+        
+        /* ADICIONA AS NOVAS PROPRIEDADES */
+        object-fit: contain;
+        width: 100%;
+    }
+    .imgs .img-container {
+        width: 300px;
+        height: 250px;
+        border-radius: 12px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        overflow: hidden;
+    }
+
+    /* Áudio/Vídeo */
+    audio, video {
+        display:block; margin:20px auto;
+        border-radius:10px;
+        box-shadow:0 0 20px #7a00ff;
+    }
+    .media-container { text-align: center; }
+
+    /* Texto */
+    p { line-height:1.7; text-align:center; color:#ccc; }
+
+    /* Discord */
+    .discord {
+        text-align:center; margin-top:20px;
+    }
+    .discord a {
+        background:#7289da; color:#fff;
+        padding:14px 25px; border-radius:12px;
+        text-decoration:none; font-weight:bold;
+        transition:0.3s;
+    }
+    .discord a:hover {
+        box-shadow:0 0 25px #7289da;
+        transform:scale(1.05);
+    }
+
+    /* Footer */
+    footer {
+        text-align:center;
+        padding:25px;
+        background:#1a1a2e;
+        color:#aaa;
+        font-size:0.9em;
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>ROBLOX STUDIO | DEV ARES</h1>
+    <div class="bio">
+        <p>
+            Há anos trabalhando e criando projetos, sempre inovando e colocando em prática.<br><br>
+            Desenvolvo qualquer sistema e script — o preço varia conforme a complexidade.<br><br>
+            Crio UGCs, animações, sistemas de dança, ferramentas, packs, sistemas de música e muito mais.<br><br>
+            Todos os modelos são feitos no <strong>Blender</strong>, buscando originalidade, criados por mim.<br><br>
+            Olá, agora que me conhece... como posso ajudar?
+        </p>
+    </div>
+</header>
+
+<nav>
+    <a onclick="openTab('ugc')">UGCs e Assets Tools</a>
+    <a onclick="openTab('emotes')">Emotes</a>
+    <a onclick="openTab('guie')">GUI de Emotes</a>
+    <a onclick="openTab('guim')">GUI de Música</a>
+    <a onclick="openTab('audio')">Áudios</a>
+    <a onclick="openTab('script')">Scripts</a>
+    <a onclick="openTab('pagamento')">Pagamento</a>
+    <a onclick="openTab('discord')">Discord</a>
+</nav>
+
+<section id="ugc" class="tab-content active">
+    <h2>UGCs e Assets Tools</h2>
+    <div class="imgs">
+        <div class="img-container">
+            <img src="ucg1.png" alt="UGC 1">
+        </div>
+        <div class="img-container">
+            <img src="ucg2.png" alt="UGC 2">
+        </div>
+        <div class="img-container">
+            <img src="ucg3.png" alt="UGC 3">
+        </div>
+    </div>
+</section>
+
+<section id="emotes" class="tab-content">
+    <h2>Emotes</h2>
+    <p>Animações de dança e interações para Roblox.</p>
+    <div class="media-container">
+        <video width="640" height="360" controls>
+            <source src="emotes.mp4" type="video/mp4">
+            Seu navegador não suporta a tag de vídeo.
+        </video>
+    </div>
+</section>
+
+<section id="guie" class="tab-content">
+    <h2>GUI de Emotes</h2>
+    <div class="imgs">
+        <div class="img-container">
+            <img src="guiemotes.png" alt="GUI de Emotes">
+        </div>
+    </div>
+    <p>Sistema de dança com favorita e sync perfeita.</p>
+</section>
+
+<section id="guim" class="tab-content">
+    <h2>GUI de Música</h2>
+    <p>GUI de música personalizável do estilo que você deseja.</p>
+</section>
+
+<section id="audio" class="tab-content">
+    <h2>Áudios</h2>
+    <audio controls>
+        <source src="exemplo-5.mp3" type="audio/mpeg">
+    </audio>
+    <p>parcerias e mix personalizados entra em contato</p>
+</section>
+
+<section id="script" class="tab-content">
+    <h2>Scripts</h2>
+    <p>Eu faço qualquer script, o preço varia de acordo com a complexidade.</p>
+</section>
+
+<section id="pagamento" class="tab-content">
+    <h2>Pagamento</h2>
+    <p>💸 No Brasil recebo somente via <strong>PIX</strong>.<br>
+        🌍 Para outros países aceito <strong>PayPal</strong>.</p>
+</section>
+
+<section id="discord" class="tab-content">
+    <h2>Mais Informações</h2>
+    <p>Entre no meu servidor Discord para suporte, encomendas e dúvidas:</p>
+    <div class="discord">
+        <a href="https://discord.gg/D4JdKYcr7r" target="_blank">🔥 Entrar no Discord 🔥</a>
+    </div>
+</section>
+
+<footer>
+    <p>© 2025 DEV ARES | Portfólio Roblox Studio</p>
+</footer>
+
+<script>
+function openTab(tabId) {
+    let contents = document.getElementsByClassName("tab-content");
+    for (let i = 0; i < contents.length; i++) {
+        contents[i].classList.remove("active");
+    }
+    document.getElementById(tabId).classList.add("active");
+}
+</script>
+
+<script type="text/javascript">
+var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+(function(){
+var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+s1.async=true;
+s1.src='https://embed.tawk.to/679ecXXX/1igXXXXXX'; // substitua pelo seu ID no tawk.to
+s1.charset='UTF-8';
+s1.setAttribute('crossorigin','*');
+s0.parentNode.insertBefore(s1,s0);
+})();
+</script>
+
+</body>
+</html>
